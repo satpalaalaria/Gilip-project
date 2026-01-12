@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Semantic Layout Demo</title>
+</head>
+<body>
+  <!-- Semantic layout -->
+  <header>
+    <h1>My Travel Blog</h1>
+    <p>Sharing my journeys around the world</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#blog">Blog</a> |
+    <a href="#about">About</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>This is a simple example page using HTML5 semantic elements.</p>
+  </section>
+
+  <section id="blog">
+    <h2>Latest Posts</h2>
+
+    <article>
+      <header>
+        <h3>Trip to Jaipur</h3>
+        <p>Posted on 10 Jan 2026</p>
+      </header>
+      <p>I visited the beautiful forts and enjoyed Rajasthani food.</p>
+    </article>
+
+    <article>
+      <header>
+        <h3>Weekend at Udaipur</h3>
+        <p>Posted on 5 Jan 2026</p>
+      </header>
+      <p>The lakes and palaces were amazing, especially at sunset.</p>
+    </article>
+
+  </section>
+
+  <aside>
+    <h4>About the Author</h4>
+    <p>I am a student who loves travelling and web development.</p>
+  </aside>
+
+  <footer>
+    <p>Author: satpal</p>
+    <p><a href="mailto:ssss@gmail.com.com">Mail</a></p>
+  </footer>
+  <!-- Figure and figcaption example -->
+  <figure>
+  <img src="./jaipur.jpg" alt="Jaipur City Palace" width="300">
+  <figcaption>Fig 1 - Evening view of Jaipur City Palace.</figcaption>
+</figure>
+<!-- Canvas example -->
+<canvas id="myCanvas" width="300" height="150" style="border:1px solid #000000;"></canvas>
+<!-- SVG examples Simple circle -->
+<svg width="120" height="120">
+  <circle cx="60" cy="60" r="40"
+          stroke="green" stroke-width="4"
+          fill="yellow" />
+</svg>
+<!-- Rectangle and text in SVG -->
+<svg width="300" height="120">
+  <!-- Blue rectangle -->
+  <rect x="10" y="10" width="120" height="60"
+        fill="lightblue" stroke="blue" stroke-width="2" />
+
+  <!-- Text -->
+  <text x="20" y="50" fill="black" font-size="16">
+    SVG Rectangle
+  </text>
+</svg>
+
+<script>
+  // Get the canvas and its drawing context
+  var c = document.getElementById("myCanvas");
+  var ctx = c.getContext("2d");
+
+  // Red rectangle
+  ctx.fillStyle = "red";
+  ctx.fillRect(10, 10, 80, 50);
+
+  // Gradient rectangle
+  var grd = ctx.createLinearGradient(120, 10, 220, 60);
+  grd.addColorStop(0, "blue");
+  grd.addColorStop(1, "white");
+  ctx.fillStyle = grd;
+  ctx.fillRect(120, 10, 100, 50);
+
+  // Text
+  ctx.font = "20px Arial";
+  ctx.fillStyle = "green";
+  ctx.fillText("Hello Canvas", 10, 100);
+</script>
+</body>
+</html>
