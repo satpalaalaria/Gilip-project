@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Examples</title>
+  </head>
+  <body>
+    <h1>CSS Examples</h1>
+    <p>All examples in one file</p>
+
+    <hr />
+
+    <!-- 1.Universal selector -->
+    <h2>1. Universal selector</h2>
+    <style>
+      /* Universal selector applies to all elements */
+      #ex1 * {
+        color: blue;
+      }
+    </style>
+    <div id="ex1">
+      <p>This text is blue.</p>
+      <h1>This heading is blue.</h1>
+    </div>
+
+    <hr />
+
+    <!-- 2.Element Selector -->
+    <h2>2. Element Selector</h2>
+    <style>
+      /* Selects all <p> elements */
+      #ex2 p {
+        color: red;
+      }
+    </style>
+    <div id="ex2">
+      <p>Paragraph styled in red.</p>
+    </div>
+
+    <hr />
+
+    <!-- 3.Class selector -->
+    <h2>3. Class selector</h2>
+    <style>
+      /* Selects elements with class="highlight" */
+      #ex3 .highlight {
+        background-color: yellow;
+      }
+    </style>
+    <div id="ex3">
+      <p class="highlight">Highlighted text.</p>
+    </div>
+
+    <hr />
+
+    <!-- 4.Id Selector -->
+    <h2>4. Id Selector</h2>
+    <style>
+      /* Selects element with id="special" */
+      #ex4 #special {
+        color: green;
+      }
+    </style>
+    <div id="ex4">
+      <p id="special">This is green text.</p>
+    </div>
+
+    <hr />
+
+    <!-- 5.Grouping Selector -->
+    <h2>5. Grouping Selector</h2>
+    <style>
+      /* Applies to h1 and p */
+      #ex5 h1,
+      #ex5 p {
+        color: purple;
+      }
+    </style>
+    <div id="ex5">
+      <h1>Heading</h1>
+      <p>Paragraph</p>
+    </div>
+
+    <hr />
+
+    <!-- 6.Descendant Selector -->
+    <h2>6. Descendant Selector</h2>
+    <style>
+      /* Selects <p> inside <div> */
+      #ex6 div p {
+        color: orange;
+      }
+    </style>
+    <div id="ex6">
+      <div><p>Orange text inside div.</p></div>
+    </div>
+
+    <hr />
+
+    <!-- 7.Child Selector -->
+    <h2>7. Child Selector</h2>
+    <style>
+      /* Selects direct child <p> of div */
+      #ex7 div > p {
+        color: teal;
+      }
+    </style>
+    <div id="ex7">
+      <div>
+        <p>Teal text</p>
+        <span><p>Not teal</p></span>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- 8.Adjacent Sibling Selector -->
+    <h2>8. Adjacent Sibling Selector</h2>
+    <style>
+      /* Selects p immediately after h1 */
+      #ex8 h1 + p {
+        color: brown;
+      }
+    </style>
+    <div id="ex8">
+      <h1>Heading</h1>
+      <p>Brown text</p>
+      <p>Normal text</p>
+    </div>
+
+    <hr />
+
+    <!-- 9.General Sibling Selector -->
+    <h2>9. General Sibling Selector</h2>
+    <style>
+      /* Selects all p after h1 */
+      #ex9 h1 ~ p {
+        color: pink;
+      }
+    </style>
+    <div id="ex9">
+      <h1>Heading</h1>
+      <p>Pink text</p>
+      <p>Pink text</p>
+    </div>
+
+    <hr />
+
+    <!-- 10.Attribute Selector -->
+    <h2>10. Attribute Selector</h2>
+    <style>
+      /* Selects input with type="text" */
+      #ex10 input[type="text"] {
+        border: 2px solid red;
+      }
+    </style>
+    <div id="ex10">
+      <input type="text" placeholder="Text box" />
+      <input type="password" placeholder="Password" />
+    </div>
+
+    <hr />
+
+    <!-- 11.Pseudo Class Hover -->
+    <h2>11. Pseudo Class Hover</h2>
+    <style>
+      #ex11 button:hover {
+        background-color: lightblue;
+      }
+    </style>
+    <div id="ex11">
+      <button>Hover me</button>
+    </div>
+
+    <hr />
+
+    <!-- 12.Psuedo class first child -->
+    <h2>12. Pseudo class first-child</h2>
+    <style>
+      #ex12 li:first-child {
+        color: red;
+      }
+    </style>
+    <div id="ex12">
+      <ul>
+        <li>First item</li>
+        <li>Second item</li>
+      </ul>
+    </div>
+
+    <hr />
+
+    <!-- 13.Psuedo class-last child -->
+    <h2>13. Pseudo class last-child</h2>
+    <style>
+      #ex13 li:last-child {
+        color: green;
+      }
+    </style>
+    <div id="ex13">
+      <ul>
+        <li>First</li>
+        <li>Last</li>
+      </ul>
+    </div>
+
+    <hr />
+
+    <!-- 14.Pseudo class-nth child -->
+    <h2>14. Pseudo class nth-child</h2>
+    <style>
+      #ex14 li:nth-child(2) {
+        color: blue;
+      }
+    </style>
+    <div id="ex14">
+      <ul>
+        <li>Item 1</li>
+        <li>Item 2 (blue)</li>
+        <li>Item 3</li>
+      </ul>
+    </div>
+
+    <hr />
+
+    <!-- 15.Color names -->
+    <h2>15. Color names</h2>
+    <style>
+      #ex15 p {
+        color: crimson;
+      }
+    </style>
+    <div id="ex15">
+      <p>Crimson text</p>
+    </div>
+
+    <hr />
+
+    <!-- 16.Hex colors -->
+    <h2>16. Hex colors</h2>
+    <style>
+      #ex16 p {
+        color: #00ff00;
+      }
+    </style>
+    <div id="ex16">
+      <p>Green text using hex</p>
+    </div>
+
+    <hr />
+
+    <!-- 17.RGB colors -->
+    <h2>17. RGB colors</h2>
+    <style>
+      #ex17 p {
+        color: rgb(0, 0, 255);
+      }
+    </style>
+    <div id="ex17">
+      <p>Blue text using RGB</p>
+    </div>
+
+    <hr />
+
+    <!-- 18.RGBA colors -->
+    <h2>18. RGBA colors</h2>
+    <style>
+      #ex18 p {
+        color: rgba(255, 0, 0, 0.5);
+      }
+    </style>
+    <div id="ex18">
+      <p>Transparent red text</p>
+    </div>
+
+    <hr />
+
+    <!-- 19.HSL colors -->
+    <h2>19. HSL colors</h2>
+    <style>
+      #ex19 p {
+        color: hsl(200, 100%, 50%);
+      }
+    </style>
+    <div id="ex19">
+      <p>HSL blue text</p>
+    </div>
+
+    <hr />
+
+    <!-- 20.Font Size in pixels -->
+    <h2>20. Font Size in pixels</h2>
+    <style>
+      #ex20 p {
+        font-size: 20px;
+      }
+    </style>
+    <div id="ex20">
+      <p>Font size 20px</p>
+    </div>
+    <hr />
+  </body>
+</html>
